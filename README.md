@@ -63,7 +63,7 @@ RealSnap 웹앱 리뉴얼의 **데스크탑 + 모바일 화면 프로토타입**
 |---|---|
 | `#MobileTry` | 홈 (비로그인) — 배너, 툴 선택, Contact sales 버튼 |
 | `#MobileHomeSigned` | 홈 (로그인) — 크레딧 칩 |
-| `#MobileHomeWebinar` · `…EN` · `…JA` | 홈 (비로그인) + 웨비나 — 한 줄 띠배너, 롤링 배너 첫 장 웨비나, 한 방향 무한 롤링. KO · EN · JA |
+| `#MobileHomeWebinar` · `…EN` · `…JA` | 홈 (비로그인) + 웨비나 — 한 줄 띠배너(핑크 "무료" 뱃지), 롤링 배너 첫 장 웨비나, 한 방향 무한 롤링. KO · EN · JA |
 | `#MobileMenu` | 햄버거 메뉴 — 친구 초대, Editorial / Updates / Pricing, 언어 |
 | `#MobileTool` | 툴 화면 |
 | `#MobileSetup` | 스타일 선택 시트 |
