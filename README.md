@@ -29,6 +29,7 @@ RealSnap 웹앱 리뉴얼의 **데스크탑 + 모바일 화면 프로토타입**
 | `#MainNew` | 홈 (첫 로그인) — 5 크레딧 웰컴 배너, 시작 가이드 |
 | `#HomeGuest` | 홈 (비로그인) — 무료 크레딧 / 무드 캔버스 롤링 배너, 툴 썸네일 |
 | `#SignupGate` | 생성 시 가입 유도 |
+| `#HomeWebinar` · `#HomeWebinarEN` · `#HomeWebinarJA` | 홈 (비로그인) + 웨비나 — 상단 블랙 띠배너, 롤링 배너 첫 장 웨비나 (다크). KO · EN · JA |
 
 ### 데스크탑 — 만들기
 
@@ -61,6 +62,7 @@ RealSnap 웹앱 리뉴얼의 **데스크탑 + 모바일 화면 프로토타입**
 |---|---|
 | `#MobileTry` | 홈 (비로그인) — 배너, 툴 선택, Contact sales 버튼 |
 | `#MobileHomeSigned` | 홈 (로그인) — 크레딧 칩 |
+| `#MobileHomeWebinar` · `…EN` · `…JA` | 홈 (비로그인) + 웨비나 — 한 줄 띠배너, 롤링 배너 첫 장 웨비나, 한 방향 무한 롤링. KO · EN · JA |
 | `#MobileMenu` | 햄버거 메뉴 — 친구 초대, Editorial / Updates / Pricing, 언어 |
 | `#MobileTool` | 툴 화면 |
 | `#MobileSetup` | 스타일 선택 시트 |
@@ -101,4 +103,7 @@ RealSnap 웹앱 리뉴얼의 **데스크탑 + 모바일 화면 프로토타입**
 
 - 디자인 확인용 프로토타입이라 실제 로그인, 결제, 생성 기능은 없고 상태만 흉내 내요.
 - 이미지와 영상은 데모용 샘플이에요.
+- 웨비나 배너
+  - 데스크탑 배경은 너비별 3장(1440 · 1024 · 768 기준)이고, 브라우저 폭이 좁아지면 오른쪽 기준으로 왼쪽이 잘려요.
+  - 띠배너 X를 누르면 닫혀요. 문구는 `lang` 값(ko · en · ja)에 따라 바뀌어요.
 - Pretendard JP는 SIL Open Font License 1.1을 따라요.
