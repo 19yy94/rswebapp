@@ -29,8 +29,8 @@ RealSnap 웹앱 리뉴얼의 **데스크탑 + 모바일 화면 프로토타입**
 | `#MainNew` | 홈 (첫 로그인) — 5 크레딧 웰컴 배너, 시작 가이드 |
 | `#HomeGuest` | 홈 (비로그인) — 무료 크레딧 / 무드 캔버스 롤링 배너, 툴 썸네일 |
 | `#SignupGate` | 생성 시 가입 유도 |
-| `#MainWebinar` · `#MainWebinarEN` · `#MainWebinarJA` | 홈 (로그인) + 웨비나 — 상단 블랙 띠배너, Quick start 아래 배너가 웨비나 ↔ Mood Canvas 롤링. KO · EN · JA |
-| `#HomeWebinar` · `#HomeWebinarEN` · `#HomeWebinarJA` | 홈 (비로그인) + 웨비나 — 상단 블랙 띠배너, 롤링 배너 첫 장 웨비나 (다크). KO · EN · JA |
+| `#MainWebinar` · `#MainWebinarEN` · `#MainWebinarJA` | 홈 (로그인) + 웨비나 — 상단 띠배너, Quick start 위 배너가 웨비나 ↔ Mood Canvas 롤링. KO · EN · JA |
+| `#HomeWebinar` · `#HomeWebinarEN` · `#HomeWebinarJA` | 홈 (비로그인) + 웨비나 — 상단 띠배너(좌우 대칭 핑크 그라디언트), 롤링 배너 첫 장 웨비나 (다크). KO · EN · JA |
 
 ### 데스크탑 — 만들기
 
