@@ -51,6 +51,6 @@ function show(n){if(!D.files[n])return;cur=n;const m=meta[n]||[n,n,1440,1000];do
 const boot='<script>(function(){var P=parent.__DC;window.__resources={};window.__resourceBlobs={};for(var k in P.files){var key="./"+encodeURIComponent(k)+".dc.html";window.__resources[key]="r/"+k;window.__resourceBlobs["r/"+k]=new Blob([P.files[k]],{type:"text/html"});}document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";var nm=h.split("#")[0].split("?")[0].replace("./","");if(nm.slice(-8)===".dc.html"){e.preventDefault();parent.__show(nm.slice(0,-8));}else if(h&&h[0]!=="#"){e.preventDefault();}},true);})();<\/script>';
 let html=D.files[n].replace('<script src="./support.js"><\/script>',boot+'<script src="'+D.supportUrl+'"><\/script>');
 ifr.srcdoc=html;draw();size();history.replaceState(null,'','#'+n);}
-window.__show=show;draw();show((location.hash||'').slice(1)||D.nav[0][1][0][0]);
+window.__show=show;if(innerWidth<=760){document.body.classList.add('fs');fsb.textContent='목록 보기';}draw();show((location.hash||'').slice(1)||D.nav[0][1][0][0]);
 })();
 </script></body></html>
